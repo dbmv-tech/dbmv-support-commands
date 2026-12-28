@@ -1,6 +1,6 @@
 <?php
 
-namespace Meanify\SupportCommands\Commands;
+namespace DBMV\SupportCommands\Commands;
 
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\Artisan;
@@ -15,7 +15,7 @@ class CreatePendingObserverCommand extends Command
      *
      * @var string
      */
-    protected $signature = 'meanify:observers:create';
+    protected $signature = 'dbmv:observers:create';
 
     /**
      * The console command description.

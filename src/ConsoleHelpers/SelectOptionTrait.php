@@ -1,6 +1,6 @@
 <?php
 
-namespace Meanify\SupportCommands\ConsoleHelpers;
+namespace DBMV\SupportCommands\ConsoleHelpers;
 
 trait SelectOptionTrait
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Meanify\SupportCommands\Listeners;
+namespace DBMV\SupportCommands\Listeners;
 
 use Illuminate\Support\Facades\Artisan;
 
@@ -16,6 +16,6 @@ class TriggerCommandsOnRunMigrationListener
      */
     public function handle(object $event): void
     {
-        Artisan::call('meanify:models:update-fillable');
+        Artisan::call('dbmv:models:update-fillable');
     }
 }

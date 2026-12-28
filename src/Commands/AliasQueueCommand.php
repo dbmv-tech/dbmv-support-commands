@@ -1,8 +1,8 @@
 <?php
 
-namespace Meanify\SupportCommands\Commands;
+namespace DBMV\SupportCommands\Commands;
 
-use Meanify\SupportCommands\ConsoleHelpers\Styles;
+use DBMV\SupportCommands\ConsoleHelpers\Styles;
 use Illuminate\Console\Command;
 use Symfony\Component\Console\Formatter\OutputFormatterStyle;
 use Symfony\Component\Process\Process;
@@ -14,7 +14,7 @@ class AliasQueueCommand extends Command
      *
      * @var string
      */
-    protected $signature = 'meanify:alias:queue {--daemon : Run with --daemon mode}
+    protected $signature = 'dbmv:alias:queue {--daemon : Run with --daemon mode}
                                                 {--memory-limit= : Memory limit in MB}
                                                 {--tries= : Number of attempts per job before failing}
                                                 {--timeout= : Maximum execution time per job (in seconds)}

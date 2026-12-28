@@ -1,18 +1,18 @@
 <?php
 
-namespace Meanify\SupportCommands\Providers;
+namespace DBMV\SupportCommands\Providers;
 
-use Meanify\SupportCommands\Listeners\TriggerCommandsOnRunMigrationListener;
+use DBMV\SupportCommands\Listeners\TriggerCommandsOnRunMigrationListener;
 use Illuminate\Database\Events\MigrationEnded;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\ServiceProvider;
-use Meanify\SupportCommands\Commands\AliasMigrateCommand;
-use Meanify\SupportCommands\Commands\AliasQueueCommand;
-use Meanify\SupportCommands\Commands\CreatePendingObserverCommand;
-use Meanify\SupportCommands\Commands\ModelUpdateFillableCommand;
+use DBMV\SupportCommands\Commands\AliasMigrateCommand;
+use DBMV\SupportCommands\Commands\AliasQueueCommand;
+use DBMV\SupportCommands\Commands\CreatePendingObserverCommand;
+use DBMV\SupportCommands\Commands\ModelUpdateFillableCommand;
 
 
-class MeanifySupportCommandsServiceProvider extends ServiceProvider
+class DbmvSupportCommandsServiceProvider extends ServiceProvider
 {
     /**
      * @return void

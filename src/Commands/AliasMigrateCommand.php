@@ -1,10 +1,10 @@
 <?php
 
-namespace Meanify\SupportCommands\Commands;
+namespace DBMV\SupportCommands\Commands;
 
 use Illuminate\Console\Command;
-use Meanify\SupportCommands\ConsoleHelpers\SelectOptionTrait;
-use Meanify\SupportCommands\ConsoleHelpers\Styles;
+use DBMV\SupportCommands\ConsoleHelpers\SelectOptionTrait;
+use DBMV\SupportCommands\ConsoleHelpers\Styles;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Symfony\Component\Console\Formatter\OutputFormatterStyle;
@@ -14,7 +14,7 @@ class AliasMigrateCommand extends Command
 {
     use SelectOptionTrait;
 
-    protected $signature = 'meanify:alias:migrate {--force : Execute without prompt} {--rollback : Alias for rollback migrations}';
+    protected $signature = 'dbmv:alias:migrate {--force : Execute without prompt} {--rollback : Alias for rollback migrations}';
 
     protected $description = 'Run the complex migrate command with a simplified alias';
 

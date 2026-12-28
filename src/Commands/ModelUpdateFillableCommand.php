@@ -1,6 +1,6 @@
 <?php
 
-namespace Meanify\SupportCommands\Commands;
+namespace DBMV\SupportCommands\Commands;
 
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\File;
@@ -13,7 +13,7 @@ class ModelUpdateFillableCommand extends Command
      *
      * @var string
      */
-    protected $signature = 'meanify:models:update-fillable';
+    protected $signature = 'dbmv:models:update-fillable';
 
     /**
      * The console command description.

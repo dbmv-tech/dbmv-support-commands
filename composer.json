@@ -1,10 +1,9 @@
 {
-  "name": "meanify-co/meanify-support-commands",
+  "name": "dbmv-tech/dbmv-support-commands",
   "description": "",
   "authors": [
     {
-      "name": "Daniel Barcelos",
-      "email": "daniel@meanify.co"
+      "name": "Daniel Barcelos"
     }
   ],
   "keywords": [
@@ -27,13 +26,13 @@
   },
   "autoload": {
     "psr-4": {
-      "Meanify\\SupportCommands\\": "src/"
+      "DBMV\\SupportCommands\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "Meanify\\SupportCommands\\Providers\\MeanifySupportCommandsServiceProvider"
+        "DBMV\\SupportCommands\\Providers\\DbmvSupportCommandsServiceProvider"
       ]
     }
   },
